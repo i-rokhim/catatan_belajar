@@ -6,7 +6,12 @@
     
     <form method="get">
         <input type="text" name="q" value="{{ q }}" placeholder="Cari judul...">
-        <input type="hidden" name="prioritas" value="{{ prioritas }}">
+        <select name="prioritas">
+            <option value="" {% if not prioritas %}selected{% endif %}>Semua</option>
+            <option value="Rendah" {% if prioritas == "Rendah" %}selected{% endif %}>Rendah</option>
+            <option value="Normal" {% if prioritas == "Normal" %}selected{% endif %}>Normal</option>
+            <option value="Tinggi" {% if prioritas == "Tinggi" %}selected{% endif %}>Tinggi</option>
+        </select>
         <button type="submit">Cari</button>
     </form>
     

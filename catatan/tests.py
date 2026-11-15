@@ -87,4 +87,4 @@ class DaftarCatatanTest(TestCase):
             {"prioritas": "Tinggi"}
         )
 
-        self.assertContains(response, 'name="prioritas" value="Tinggi"')
+        self.assertContains(response, '<option value="Tinggi" selected>')
